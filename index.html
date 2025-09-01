@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fidelity Investment Company</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #6dd5fa, #2980b9);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #fff;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3em;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .success-button {
+            background-color: #28a745; /* Green */
+            color: white;
+            font-size: 1.3em;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .success-button:hover {
+            background-color: #218838;
+        }
+
+        p.message {
+            margin-top: 25px;
+            font-size: 1.2em;
+            max-width: 600px;
+            line-height: 1.6;
+        }
+
+        p.motto {
+            margin-top: 20px;
+            font-size: 1.4em;
+            font-style: italic;
+            color: #ffd700; /* Gold */
+        }
+
+        footer {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background: rgba(0,0,0,0.6);
+            padding: 15px;
+            font-size: 1.1em;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2em;
+            }
+            .success-button {
+                padding: 12px 25px;
+                font-size: 1em;
+            }
+            p.message, p.motto, footer {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Fidelity Investment Company</h1>
+    <button class="success-button">Accounts created successfully</button>
+    <p class="message">
+        Your investment account has been created successfully. Make your payment and start your investment and receive your profit after 3 hours — no delay, no second payment.
+    </p>
+    <p class="motto">Trusted and guaranteed investment</p>
+    <footer>You have only 1 hour to pay</footer>
+</body>
+</html>
